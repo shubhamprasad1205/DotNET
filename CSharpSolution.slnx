@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="01DotNetCore/01DotNetCore.csproj" />
+  <Project Path="02Demo_OOP_Inheritance/02Demo_OOP_Inheritance.csproj" />
+  <Project Path="03Demo_Interface/03Demo_Interface.csproj" />
+  <Project Path="04Demo_Abstract/04Demo_Abstract.csproj" />
+  <Project Path="06Demo_Inheritance/06Demo_Inheritance.csproj" />
+</Solution>

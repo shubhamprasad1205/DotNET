@@ -1,7 +1,24 @@
 <Solution>
-  <Project Path="01DotNetCore/01DotNetCore.csproj" />
-  <Project Path="02Demo_OOP_Inheritance/02Demo_OOP_Inheritance.csproj" />
-  <Project Path="03Demo_Interface/03Demo_Interface.csproj" />
-  <Project Path="04Demo_Abstract/04Demo_Abstract.csproj" />
-  <Project Path="06Demo_Inheritance/06Demo_Inheritance.csproj" />
+  <Project Path="10Demo_Delegates/10Demo_Delegates.csproj" Id="ef292fcf-559f-42d8-84b2-43ef7b5622de" />
+  <Project Path="11Demo_MulticastDelegate/11Demo_MulticastDelegate.csproj" Id="ce47889b-f065-4731-9c29-f073a0247f2d" />
+  <Project Path="12Demo_Events/12Demo_Events.csproj" Id="acaed1d5-2f03-4dd9-a550-e4e069a86eb7" />
+  <Project Path="13Demo_ObserverPattern/13Demo_ObserverPattern.csproj" Id="29e23329-506e-4008-9ca5-ed9854cd293e" />
+  <Project Path="14Demo_Generic/14Demo_Generic.csproj" Id="35a1149d-f94f-4f92-b7b2-b14171572c73" />
+  <Project Path="15Demo_Collections/15Demo_Collections.csproj" Id="038f3bcf-0a30-446e-9579-b6f73d4fd2dc" />
+  <Project Path="16Demo_Genericc/16Demo_Genericc.csproj" Id="95b5c6e3-66be-4e4a-9d64-a83a9720faf4" />
+  <Project Path="17Demo_FileIO/17Demo_FileIO.csproj" Id="beb5c41d-e8f8-4d2c-a8b5-fb88438d23ea" />
+  <Project Path="18Demo_BinarySerialization/18Demo_BinarySerialization.csproj" Id="f9981ea6-c224-4c78-8f06-74ac0689e2cf" />
+  <Project Path="19Demo_xmlSerialization/19Demo_xmlSerialization.csproj" Id="c9ab247f-9d5a-40a2-a18d-8ee541880907" />
+  <Project Path="20Demo_JSON_Serialization/20Demo_JSON_Serialization.csproj" Id="123b0162-3b26-4c94-8e9a-29c384c8080c" />
+  <Project Path="21Demo_CMathLib/21Demo_CMathLib.csproj" Id="00048f42-b858-42ca-a72a-3960d488937f" />
+  <Project Path="22Demo_Reflection/22Demo_Reflection.csproj" Id="635ef821-8570-40a2-879a-54f5ea295eda" />
+  <Project Path="D:/.Net/CSharpSolution/01DotNetCore/01DotNetCore.csproj" />
+  <Project Path="D:/.Net/CSharpSolution/02Demo_OOP_Inheritance/02Demo_OOP_Inheritance.csproj" />
+  <Project Path="D:/.Net/CSharpSolution/03Demo_Interface/03Demo_Interface.csproj" />
+  <Project Path="D:/.Net/CSharpSolution/04Demo_Abstract/04Demo_Abstract.csproj" />
+  <Project Path="D:/.Net/CSharpSolution/05Demo_Logger/05Demo_Logger.csproj" />
+  <Project Path="D:/.Net/CSharpSolution/06Demo_Inheritance/06Demo_Inheritance.csproj" />
+  <Project Path="D:/.Net/CSharpSolution/07Demo_InterfaceImplementation/07Demo_InterfaceImplementation.csproj" Id="fb8a479e-57d7-4045-b559-cb5a7fd3415d" />
+  <Project Path="D:/.Net/CSharpSolution/08Demo_ImprovedLogger/08Demo_ImprovedLogger.csproj" Id="bfc93b02-4cc5-46a6-9f46-ff556ceae316" />
+  <Project Path="D:/.Net/CSharpSolution/09Demo_Notepad/09Demo_Notepad.csproj" Id="442f7e6f-04ac-4ec3-ac68-08268bc2bfae" />
 </Solution>
